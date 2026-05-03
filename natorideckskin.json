@@ -1,0 +1,11 @@
+{
+    "name":"natoriDeckskin",
+    "id":"natoriDeckskin",
+    "version":"1.0.0",
+    "author":["HeroOfYore"],
+    "description":"A custom natori deck skin for each suit",
+    "prefix":"natori",
+    "main_file":"natorideckskin.lua",
+    "priority":-10,
+    "display_name":"ND"
+}
